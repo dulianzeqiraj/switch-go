@@ -88,7 +88,8 @@ files `res/fig_*.json` and `res_fk/fig_fushekuqe.json`; two of them read the sol
 `run_section` before. GNU Octave
 without a display draws the figures with `xvfb-run -a octave --no-gui --eval "sw_figs"`.
 Figure 1 of the article and Figure S2 of the Supporting Information are flowcharts of the method and of
-this code; they are drawn in the manuscript and hold no computed numbers.
+this code, placed in the manuscript as images. The only computed numbers they show are the switch times
+0.2026 T and 0.7974 T in Figure 1, which are those of Table 1 (`sw_e1_constants`).
 
 The seeds are fixed in the scripts, so GNU Octave gives the numbers in `res/` again; only the running times
 change (on another machine the last digits may differ). MATLAB draws other random numbers from the same seeds:
