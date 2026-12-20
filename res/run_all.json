@@ -1,0 +1,6 @@
+{
+  "experiment":["sw_e1_constants","sw_e1_duration","sw_e2_finiteT","sw_e5_regime","sw_e6_cm","sw_e7_remarks"],
+  "runtime_s":[1714.3728439807892,355.2364728450775,3217.9905438423159,1041.530746936798,103.61085200309754,222.08117699623109],
+  "total_s":6654.822728872299,
+  "octave_or_matlab_version":"8.4.0"
+}
