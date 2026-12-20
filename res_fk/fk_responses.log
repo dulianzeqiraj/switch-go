@@ -1,0 +1,93 @@
+Fushe-Kuqe model case of the coastal wells: response of the pumped water to abstraction changes of 2% of the inflow of the section
+steps after 2001: first 0.01 d, ratio 1.05, up to 300 years; chloride of seawater 21781.3 mg/L, of the fresh end member 12.92 mg/L
+case 1: member p50, inflow x1, sea boundary at the lagoon shore, well 503 at 1050 m, screen 40-50 m below ground: 6 screen cells of 2201 (cells 903-1204 m from the sea boundary, 38.4-48.4 m below ground)
+   natural fraction 0.04774 (case study 0.04774, difference 1.2e-13); sample 0.0476; abstraction 0.0000 of the inflow (0.000 m2/d), inflow 5.054 m2/d
+   chloride 1984, 1999, 2001 of the model case: [1052.2 1052.2 1052.2] mg/L (case study [1052.2 1052.2 1052.2], largest difference 0.00 mg/L; observed [961 1070 1048])
+   base march after 2001: 1052.2, 1052.2, 1052.2 mg/L at 1, 10 and 300 years; steady 1052.2 mg/L
+   response to +dQ at 1, 10, 300 years: 4.7183, 23.2318, 41.8017 mg/L; to -dQ: -4.6174, -22.8375, -41.4129 mg/L; steady +-dQ: 41.8026, -41.4135 mg/L
+   271 steps, [0 0 0] halvings, at most 4 Newton iterations; steady residuals [8.7e-13 6.6e-13 7.4e-13]; 86 s
+case 2: member p50, inflow x1, sea boundary at the lagoon shore, well 341 at 400 m, screen 40-50 m below ground: 6 screen cells of 2201 (cells 201-501 m from the sea boundary, 38.4-48.4 m below ground)
+   natural fraction 0.17922 (case study 0.17922, difference 1.8e-13); sample 0.0471; abstraction 0.0000 of the inflow (0.000 m2/d), inflow 5.054 m2/d
+   chloride 1984, 1999, 2001 of the model case: [3914.2 3914.2 3914.2] mg/L (case study [3914.2 3914.2 3914.2], largest difference 0.00 mg/L; observed [1136 1008 1037])
+   base march after 2001: 3914.2, 3914.2, 3914.2 mg/L at 1, 10 and 300 years; steady 3914.2 mg/L
+   response to +dQ at 1, 10, 300 years: 15.0997, 37.8268, 46.8681 mg/L; to -dQ: -14.9365, -37.5325, -47.0944 mg/L; steady +-dQ: 46.8685, -47.0942 mg/L
+   271 steps, [0 0 0] halvings, at most 5 Newton iterations; steady residuals [6.2e-13 6.6e-13 8.1e-13]; 39 s
+case 3: member p05, inflow x1, sea boundary at the lagoon shore, well 503 at 1050 m, screen 40-50 m below ground: 6 screen cells of 2361 (cells 903-1204 m from the sea boundary, 38.4-48.4 m below ground)
+   natural fraction 0.00989 (case study 0.00989, difference -1.6e-13); sample 0.0476; abstraction 0.4830 of the inflow (3.942 m2/d), inflow 8.161 m2/d
+   chloride 1984, 1999, 2001 of the model case: [871.6 1036.6 1050.8] mg/L (case study [871.6 1036.6 1050.8], largest difference 0.00 mg/L; observed [961 1070 1048])
+   base march after 2001: 1057.2, 1102.3, 1175.0 mg/L at 1, 10 and 300 years; steady 1175.0 mg/L
+   response to +dQ at 1, 10, 300 years: 11.2353, 38.9102, 61.5628 mg/L; to -dQ: -11.0639, -37.7377, -60.0582 mg/L; steady +-dQ: 61.5628, -60.0583 mg/L
+   271 steps, [0 0 0] halvings, at most 4 Newton iterations; steady residuals [5.5e-13 6.8e-13 6.5e-13]; 123 s
+case 4: member p05, inflow x1, sea boundary at the lagoon shore, well 503 at 1050 m, screen 60-90 m below ground: 18 screen cells of 2361 (cells 903-1204 m from the sea boundary, 58.4-88.4 m below ground)
+   natural fraction 0.02936 (case study 0.02936, difference -3.6e-13); sample 0.0476; abstraction 0.1971 of the inflow (1.609 m2/d), inflow 8.161 m2/d
+   chloride 1984, 1999, 2001 of the model case: [966.3 1042.6 1049.1] mg/L (case study [966.3 1042.6 1049.1], largest difference 0.00 mg/L; observed [961 1070 1048])
+   base march after 2001: 1052.1, 1071.5, 1094.0 mg/L at 1, 10 and 300 years; steady 1094.0 mg/L
+   response to +dQ at 1, 10, 300 years: 7.9769, 31.3887, 52.1704 mg/L; to -dQ: -7.8915, -30.7115, -50.2035 mg/L; steady +-dQ: 52.1704, -50.2035 mg/L
+   271 steps, [0 0 0] halvings, at most 4 Newton iterations; steady residuals [7.1e-13 6.5e-13 8.6e-13]; 63 s
+case 5: member p05, inflow x1, sea boundary at the lagoon shore, well 341 at 400 m, screen 40-50 m below ground: 6 screen cells of 2361 (cells 201-501 m from the sea boundary, 38.4-48.4 m below ground)
+   natural fraction 0.09313 (case study 0.09313, difference -5.3e-13); sample 0.0471; abstraction 0.0000 of the inflow (0.000 m2/d), inflow 8.161 m2/d
+   chloride 1984, 1999, 2001 of the model case: [2040.3 2040.3 2040.3] mg/L (case study [2040.3 2040.3 2040.3], largest difference 0.00 mg/L; observed [1136 1008 1037])
+   base march after 2001: 2040.3, 2040.3, 2040.3 mg/L at 1, 10 and 300 years; steady 2040.3 mg/L
+   response to +dQ at 1, 10, 300 years: 17.8784, 39.1156, 46.1352 mg/L; to -dQ: -17.6104, -38.6226, -45.4931 mg/L; steady +-dQ: 46.1352, -45.4931 mg/L
+   271 steps, [0 0 0] halvings, at most 3 Newton iterations; steady residuals [5.9e-13 7.7e-13 5.3e-13]; 42 s
+case 6: member p95, inflow x1, sea boundary at the lagoon shore, well 503 at 1050 m, screen 40-50 m below ground: 6 screen cells of 2433 (cells 903-1204 m from the sea boundary, 38.0-48.0 m below ground)
+   natural fraction 0.08696 (case study 0.08696, difference -1.7e-12); sample 0.0476; abstraction 0.0000 of the inflow (0.000 m2/d), inflow 2.643 m2/d
+   chloride 1984, 1999, 2001 of the model case: [1905.8 1905.8 1905.8] mg/L (case study [1905.8 1905.8 1905.8], largest difference 0.00 mg/L; observed [961 1070 1048])
+   base march after 2001: 1905.8, 1905.8, 1905.8 mg/L at 1, 10 and 300 years; steady 1905.8 mg/L
+   response to +dQ at 1, 10, 300 years: 3.0859, 21.0039, 49.0746 mg/L; to -dQ: -3.0325, -20.7084, -48.2765 mg/L; steady +-dQ: 49.3472, -48.5143 mg/L
+   271 steps, [0 0 0] halvings, at most 4 Newton iterations; steady residuals [5.4e-13 4.1e-13 4.8e-13]; 46 s
+case 7: member p95, inflow x1, sea boundary at the lagoon shore, well 341 at 400 m, screen 40-50 m below ground: 6 screen cells of 2433 (cells 201-501 m from the sea boundary, 38.0-48.0 m below ground)
+   natural fraction 0.23360 (case study 0.23360, difference -2.2e-12); sample 0.0471; abstraction 0.0000 of the inflow (0.000 m2/d), inflow 2.643 m2/d
+   chloride 1984, 1999, 2001 of the model case: [5098.1 5098.1 5098.1] mg/L (case study [5098.1 5098.1 5098.1], largest difference 0.00 mg/L; observed [1136 1008 1037])
+   base march after 2001: 5098.1, 5098.1, 5098.1 mg/L at 1, 10 and 300 years; steady 5098.1 mg/L
+   response to +dQ at 1, 10, 300 years: 8.8195, 31.4290, 43.2690 mg/L; to -dQ: -8.7369, -31.2762, -43.0183 mg/L; steady +-dQ: 43.3774, -43.1248 mg/L
+   271 steps, [0 0 0] halvings, at most 3 Newton iterations; steady residuals [5e-13 4.1e-13 5.1e-13]; 44 s
+case 8: member p05, inflow x2, sea boundary at the lagoon shore, well 341 at 400 m, screen 40-50 m below ground: 6 screen cells of 2361 (cells 201-501 m from the sea boundary, 38.4-48.4 m below ground)
+   natural fraction 0.02763 (case study 0.02763, difference -1.7e-13); sample 0.0471; abstraction 0.2312 of the inflow (3.774 m2/d), inflow 16.322 m2/d
+   chloride 1984, 1999, 2001 of the model case: [1026.3 1036 1036.2] mg/L (case study [1026.3 1036 1036.2], largest difference 0.00 mg/L; observed [1136 1008 1037])
+   base march after 2001: 1036.3, 1036.7, 1036.8 mg/L at 1, 10 and 300 years; steady 1036.8 mg/L
+   response to +dQ at 1, 10, 300 years: 22.6036, 40.6799, 43.7940 mg/L; to -dQ: -22.1774, -39.5552, -42.5904 mg/L; steady +-dQ: 43.7940, -42.5904 mg/L
+   271 steps, [0 0 0] halvings, at most 3 Newton iterations; steady residuals [6.1e-13 5e-13 4.7e-13]; 107 s
+case 9: member o50, inflow x1, sea boundary at the open coast, well 503 at 1670 m, screen 40-50 m below ground: 6 screen cells of 2901 (cells 1504-1805 m from the sea boundary, 39.1-49.1 m below ground)
+   natural fraction 0.04413 (case study 0.04413, difference 3.2e-12); sample 0.0476; abstraction 0.0578 of the inflow (0.231 m2/d), inflow 3.989 m2/d
+   chloride 1984, 1999, 2001 of the model case: [1034.7 1047.8 1049.1] mg/L (case study [1034.7 1047.8 1049.1], largest difference 0.00 mg/L; observed [961 1070 1048])
+   base march after 2001: 1049.8, 1055.9, 1098.1 mg/L at 1, 10 and 300 years; steady 1098.2 mg/L
+   response to +dQ at 1, 10, 300 years: 2.8857, 17.4486, 46.3369 mg/L; to -dQ: -2.8247, -17.2289, -43.9792 mg/L; steady +-dQ: 46.4523, -44.0396 mg/L
+   271 steps, [0 0 0] halvings, at most 4 Newton iterations; steady residuals [7.3e-13 6.9e-13 7.7e-13]; 80 s
+case 10: member o50, inflow x1, sea boundary at the open coast, well 341 at 2410 m, screen 40-50 m below ground: 6 screen cells of 2901 (cells 2306-2607 m from the sea boundary, 39.1-49.1 m below ground)
+   natural fraction 0.01199 (case study 0.01199, difference 1.5e-12); sample 0.0471; abstraction 0.6663 of the inflow (2.658 m2/d), inflow 3.989 m2/d
+   chloride 1984, 1999, 2001 of the model case: [801.6 1010.8 1038.2] mg/L (case study [801.6 1010.8 1038.2], largest difference 0.00 mg/L; observed [1136 1008 1037])
+   base march after 2001: 1052.0, 1178.2, 2080.1 mg/L at 1, 10 and 300 years; steady 2088.9 mg/L
+   response to +dQ at 1, 10, 300 years: 4.9207, 22.4875, 86.9115 mg/L; to -dQ: -4.8607, -22.2179, -84.3798 mg/L; steady +-dQ: 87.1260, -84.6226 mg/L
+   271 steps, [0 0 0] halvings, at most 8 Newton iterations; steady residuals [6.4e-13 6.8e-13 6.8e-13]; 177 s
+case 11: member o05, inflow x1, sea boundary at the open coast, well 503 at 1670 m, screen 40-50 m below ground: 6 screen cells of 2663 (cells 1504-1805 m from the sea boundary, 38.4-48.4 m below ground)
+   natural fraction 0.00760 (case study 0.00760, difference -7.5e-14); sample 0.0476; abstraction 0.6092 of the inflow (3.698 m2/d), inflow 6.070 m2/d
+   chloride 1984, 1999, 2001 of the model case: [767.3 1019.6 1050.2] mg/L (case study [767.3 1019.6 1050.2], largest difference 0.00 mg/L; observed [961 1070 1048])
+   base march after 2001: 1065.1, 1190.6, 1599.0 mg/L at 1, 10 and 300 years; steady 1599.1 mg/L
+   response to +dQ at 1, 10, 300 years: 8.0479, 31.3863, 78.8120 mg/L; to -dQ: -7.9441, -30.8400, -75.6592 mg/L; steady +-dQ: 78.8127, -75.6609 mg/L
+   271 steps, [0 0 0] halvings, at most 5 Newton iterations; steady residuals [6.1e-13 7.5e-13 6.6e-13]; 85 s
+case 12: member o05, inflow x1, sea boundary at the open coast, well 341 at 2410 m, screen 40-50 m below ground: 6 screen cells of 2663 (cells 2306-2607 m from the sea boundary, 38.4-48.4 m below ground)
+   natural fraction 0.00026 (case study 0.00026, difference -7.1e-15); sample 0.0471; abstraction 0.9547 of the inflow (5.795 m2/d), inflow 6.070 m2/d
+   chloride 1984, 1999, 2001 of the model case: [480.2 976.1 1038.3] mg/L (case study [480.2 976.1 1038.3], largest difference 0.00 mg/L; observed [1136 1008 1037])
+   base march after 2001: 1069.1, 1343.7, 2575.4 mg/L at 1, 10 and 300 years; steady 2577.5 mg/L
+   response to +dQ at 1, 10, 300 years: 8.6294, 33.9198, 130.0895 mg/L; to -dQ: -8.5378, -33.4641, -124.3143 mg/L; steady +-dQ: 129.7691, -124.6064 mg/L
+   271 steps, [0 0 0] halvings, at most 6 Newton iterations; steady residuals [7.4e-13 6.3e-13 7e-13]; 94 s
+case 13: member o95, inflow x1, sea boundary at the open coast, well 341 at 2410 m, screen 40-50 m below ground: 6 screen cells of 3139 (cells 2306-2607 m from the sea boundary, 39.4-49.4 m below ground)
+   natural fraction 0.04195 (case study 0.04195, difference 1.2e-12); sample 0.0471; abstraction 0.0741 of the inflow (0.559 m2/d), inflow 7.543 m2/d
+   chloride 1984, 1999, 2001 of the model case: [1011.2 1034.7 1037.7] mg/L (case study [1011.2 1034.7 1037.7], largest difference 0.00 mg/L; observed [1136 1008 1037])
+   base march after 2001: 1039.2, 1051.7, 1091.5 mg/L at 1, 10 and 300 years; steady 1091.5 mg/L
+   response to +dQ at 1, 10, 300 years: 4.7537, 19.9267, 46.8894 mg/L; to -dQ: -4.6488, -19.3563, -45.9524 mg/L; steady +-dQ: 46.8927, -45.9560 mg/L
+   271 steps, [0 0 0] halvings, at most 4 Newton iterations; steady residuals [1.9e-12 2.1e-12 2.2e-12]; 101 s
+case 14: member p05, inflow x1.4, sea boundary at the lagoon shore, well 503 at 1050 m, screen 40-50 m below ground: 6 screen cells of 2361 (cells 903-1204 m from the sea boundary, 38.4-48.4 m below ground)
+   natural fraction 0.00197 (case study 0.00197, difference -4.6e-14); sample 0.0476; abstraction 0.6414 of the inflow (7.328 m2/d), inflow 11.425 m2/d
+   chloride 1984, 1999, 2001 of the model case: [837.1 1036.9 1050.2] mg/L (case study [837.1 1036.9 1050.2], largest difference 0.00 mg/L; observed [961 1070 1048])
+   base march after 2001: 1056.1, 1095.1, 1132.8 mg/L at 1, 10 and 300 years; steady 1132.8 mg/L
+   response to +dQ at 1, 10, 300 years: 15.6180, 47.6991, 72.4864 mg/L; to -dQ: -15.3932, -46.1863, -69.1553 mg/L; steady +-dQ: 72.4864, -69.1553 mg/L
+   271 steps, [0 0 0] halvings, at most 4 Newton iterations; steady residuals [8.6e-13 5.7e-13 6.1e-13]; 63 s
+case 15: member p05, inflow x2, sea boundary at the lagoon shore, well 503 at 1050 m, screen 40-50 m below ground: 6 screen cells of 2361 (cells 903-1204 m from the sea boundary, 38.4-48.4 m below ground)
+   natural fraction 0.00015 (case study 0.00015, difference -3.7e-15); sample 0.0476; abstraction 0.7640 of the inflow (12.470 m2/d), inflow 16.322 m2/d
+   chloride 1984, 1999, 2001 of the model case: [862.9 1040.5 1049.7] mg/L (case study [862.9 1040.5 1049.7], largest difference 0.00 mg/L; observed [961 1070 1048])
+   base march after 2001: 1053.6, 1074.9, 1087.9 mg/L at 1, 10 and 300 years; steady 1087.9 mg/L
+   response to +dQ at 1, 10, 300 years: 20.3153, 60.2919, 83.1241 mg/L; to -dQ: -20.0294, -57.4926, -79.6186 mg/L; steady +-dQ: 83.1241, -79.6186 mg/L
+   271 steps, [0 0 0] halvings, at most 4 Newton iterations; steady residuals [4.8e-13 4.9e-13 6.6e-13]; 60 s
+done

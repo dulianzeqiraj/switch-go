@@ -11,7 +11,7 @@ K.palette = @palette; K.scl = @scl; K.font = @fontName; K.fs = @fs;
 K.minus = @trueMinus; K.ifelse = @ifelse;
 K.newFigure = @newFigure; K.newAxes = @newAxes; K.finishAxes = @finishAxes;
 K.linLabels = @linLabels; K.logLabels = @logLabels; K.panelLabel = @panelLabel;
-K.legendItem = @legendItem; K.drawLegend = @drawLegend;
+K.legendItem = @legendItem; K.drawLegend = @drawLegend; K.drawLegendAuto = @drawLegendAuto;
 K.saveFigure = @saveFigure; K.say = @say;
 if exist('OCTAVE_VERSION', 'builtin') ~= 0
     warning('off', 'Octave:print:figure-too-large');
@@ -161,6 +161,19 @@ for k = 1:numel(items)
          'HorizontalAlignment', 'left', 'VerticalAlignment', 'middle', 'Clipping', 'off');
 end
 set(ax, 'XLim', [0 pos(3)], 'YLim', [0 pos(4)], 'Visible', 'off');
+end
+
+function drawLegendAuto(fig, x0, y0, items, nRows, rowH)
+% Legend without a frame whose column widths follow the longest label of each column (design units).
+if nargin < 6, rowH = 0.42; end
+nCols = ceil(numel(items) / nRows); w = zeros(1, nCols);
+for k = 1:numel(items)
+    c = floor((k - 1) / nRows) + 1;
+    lab = regexprep(items{k}.label, '\\[a-zA-Z]+', 'x'); lab = regexprep(lab, '[_^{}]', '');
+    nch = sum(double(lab) < 128 | double(lab) >= 192);      % characters, not UTF-8 bytes
+    w(c) = max(w(c), 1.3 + 0.148 * nch);
+end
+drawLegend(fig, [x0, y0, sum(w), nRows * rowH], items, nRows, w);
 end
 
 function saveFigure(fig, out, name, lg)

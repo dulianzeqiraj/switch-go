@@ -1,0 +1,11 @@
+Grid check of the model case: columns within the first 3.1 km split into 4, layers into 2; same screen extent, abstraction, history and marches
+case 1: member p50, inflow x1, well 503: model grid 2201 cells (6 in the screen), refined grid 10518 cells (48 in the screen); screen [902.68 1203.6 38.413 48.413] and [902.68 1203.6 38.413 48.413]
+   natural chloride 1052.2 and 870.6 mg/L; 2001 chloride 1052.2 and 870.6 mg/L (model and refined grid; abstraction 0.0000 of the inflow on both)
+   271 steps, [0 0 0] halvings, at most 6 Newton iterations; steady residuals [4.6e-13 4.7e-13 4.8e-13]; 449 s
+case 8: member p05, inflow x2, well 341: model grid 2361 cells (6 in the screen), refined grid 11207 cells (48 in the screen); screen [200.6 501.49 38.376 48.376] and [200.6 501.49 38.376 48.376]
+   natural chloride 614.4 and 264.3 mg/L; 2001 chloride 1036.2 and 535.7 mg/L (model and refined grid; abstraction 0.2312 of the inflow on both)
+   271 steps, [0 0 0] halvings, at most 4 Newton iterations; steady residuals [4.6e-13 4.1e-13 3.9e-13]; 491 s
+case 10: member o50, inflow x1, well 341: model grid 2901 cells (6 in the screen), refined grid 12302 cells (48 in the screen); screen [2305.9 2606.6 39.125 49.125] and [2305.9 2606.6 39.125 49.125]
+   natural chloride 274.0 and 234.3 mg/L; 2001 chloride 1038.2 and 888.2 mg/L (model and refined grid; abstraction 0.6663 of the inflow on both)
+   271 steps, [0 2 0] halvings, at most 13 Newton iterations; steady residuals [7.2e-13 9.2e-13 9.4e-13]; 1138 s
+done

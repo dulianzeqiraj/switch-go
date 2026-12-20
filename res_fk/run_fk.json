@@ -1,0 +1,6 @@
+{
+  "step":["sw_fk_responses","sw_fk_grid","sw_fk_design","sw_fk_figdata"],
+  "runtime_s":[1211.0307500362397,2077.5593600273134,1755.599596977234,0.06769585609436035],
+  "total_s":5044.257452011108,
+  "octave_or_matlab_version":"8.4.0"
+}
